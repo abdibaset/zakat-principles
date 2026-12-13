@@ -39,6 +39,12 @@ python3 scripts/build_db.py
 python3 scripts/search.py "zakah"
 python3 scripts/search.py "الزكاة"
 python3 scripts/search.py --topic kitab-al-zakah
+
+# Audit verification progress and data integrity
+python3 scripts/audit.py
+
+# Launch local review & verification workbench (http://127.0.0.1:8765)
+python3 scripts/review.py
 ```
 
 ## Project Layout
@@ -48,3 +54,5 @@ python3 scripts/search.py --topic kitab-al-zakah
 - `data/sources/` — Verbatim source files organized by Quran, Hadith, and scholar/book
 - `scripts/build_db.py` — Validates JSON and compiles `dist/zakat.db`
 - `scripts/search.py` — CLI for searching and inspecting citations
+- `scripts/audit.py` — Checks data integrity and prints verification progress per source
+- `scripts/review.py` — Local web workbench for reviewing, verifying, and tagging entries
