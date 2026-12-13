@@ -9,6 +9,10 @@ An open-source database of verbatim primary Islamic texts on Zakat—the Quran, 
 - **Fast Search:** Compiles into a single portable SQLite database (`dist/zakat.db`) with full-text search across English and Arabic.
 - **Clean Licensing:** Only public-domain or openly licensed texts are stored verbatim. Copyrighted works are referenced by citation only unless redistribution is permitted.
 
+## AI Usage & Disclaimer
+
+Parts of the code, tooling, and data structuring in this repository are created with the assistance of AI. Because religious texts require precision, entries are marked with a `verified` flag (`true`/`false`) and should be cross-checked against original print editions and qualified scholars. Corrections via Pull Requests or Issues are always welcome.
+
 ## Data Hierarchy
 
 ```text
