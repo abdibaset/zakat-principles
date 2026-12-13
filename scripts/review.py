@@ -526,13 +526,16 @@ def external_url_for(src: dict, entry: dict) -> str | None:
     """Build a direct verification link to a trusted upstream reference when possible."""
     source_id = src.get("id", "")
     entry_num = str(entry.get("entry_number", ""))
+    permalink = str(entry.get("permalink", ""))
     if source_id == "quran" and ":" in entry_num:
         surah, ayah = entry_num.split(":", 1)
         return f"https://quran.com/{surah}/{ayah}"
-    if source_id == "sahih-bukhari" and entry_num.isdigit():
-        return f"https://sunnah.com/bukhari:{entry_num}"
-    if source_id == "sahih-muslim" and entry_num.isdigit():
-        return f"https://sunnah.com/muslim:{entry_num}"
+    if source_id == "sahih-bukhari":
+        base_num = entry_num.split("-", 1)[0]
+        if base_num.isdigit():
+            return f"https://sunnah.com/bukhari:{base_num}"
+    if source_id == "sahih-muslim" and permalink.startswith("/muslim/"):
+        return f"https://sunnah.com{permalink}"
     return src.get("source_url")
 
 
