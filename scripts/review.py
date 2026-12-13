@@ -163,29 +163,19 @@ HTML_PAGE = r"""<!DOCTYPE html>
       font-size: 0.9rem;
     }
 
-    .reviewer-bar {
-      margin-top: 0.75rem;
+    .reviewer-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.55rem;
-      padding: 0.55rem 0.75rem;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
+      gap: 0.5rem;
       font-size: 0.85rem;
     }
 
-    .reviewer-bar strong {
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .reviewer-bar input {
+    .reviewer-row input {
       flex: 1 1 180px;
     }
 
-    .reviewer-bar input.invalid {
+    .reviewer-row input.invalid {
       border-color: #dc2626;
       outline: 1px solid #dc2626;
     }
@@ -367,11 +357,6 @@ HTML_PAGE = r"""<!DOCTYPE html>
           <progress id="progress-bar" max="100" value="0"></progress>
         </div>
       </div>
-      <div class="reviewer-bar">
-        <strong>Verifier (required to verify):</strong>
-        <input id="verifier-name" type="text" placeholder="Your full name *" autocomplete="name" aria-label="Verifier full name" required>
-        <input id="verifier-email" type="email" placeholder="Your contact email *" autocomplete="email" aria-label="Verifier contact email" required>
-      </div>
       <div class="controls">
         <select id="source-filter" aria-label="Filter by source"></select>
         <select id="status-filter" aria-label="Filter by verification status">
@@ -472,8 +457,10 @@ HTML_PAGE = r"""<!DOCTYPE html>
           ? `<a class="ext-link" href="${escapeHtml(entry.external_url)}" target="_blank" rel="noopener noreferrer">Check original &#8599;</a>`
           : '';
 
-        const vby = entry.verified_by;
-        const verifiedLine = entry.verified && vby && vby.name
+        const vby = entry.verified_by || {};
+        const defaultName = vby.name || localStorage.getItem('zp_verifier_name') || '';
+        const defaultEmail = vby.email || localStorage.getItem('zp_verifier_email') || '';
+        const verifiedLine = entry.verified && vby.name
           ? `<div class="verified-meta">Verified by ${escapeHtml(vby.name)} (${escapeHtml(vby.email || '')})${vby.verified_at ? ' · ' + escapeHtml(vby.verified_at.slice(0, 10)) : ''}</div>`
           : '';
 
@@ -501,6 +488,10 @@ HTML_PAGE = r"""<!DOCTYPE html>
               <div class="topics-grid" aria-label="Topics for ${escapeHtml(entry.reference_en)}">
                 ${topicBoxes}
               </div>
+              <div class="reviewer-row">
+                <input type="text" class="verifier-name-input" placeholder="Verifier full name *" value="${escapeHtml(defaultName)}" autocomplete="name" aria-label="Verifier full name">
+                <input type="email" class="verifier-email-input" placeholder="Verifier contact email *" value="${escapeHtml(defaultEmail)}" autocomplete="email" aria-label="Verifier contact email">
+              </div>
               <div class="actions-row">
                 <input type="text" class="notes-input" placeholder="Reviewer notes (optional)" value="${escapeHtml(entry.notes || '')}" aria-label="Reviewer notes">
                 <button type="button" class="save-btn">Save</button>
@@ -525,8 +516,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
     async function saveCard(card, entry, verifiedValue) {
       const toast = card.querySelector('.toast');
-      const nameInput = document.getElementById('verifier-name');
-      const emailInput = document.getElementById('verifier-email');
+      const nameInput = card.querySelector('.verifier-name-input');
+      const emailInput = card.querySelector('.verifier-email-input');
       const verifierName = nameInput.value.trim();
       const verifierEmail = emailInput.value.trim();
 
@@ -541,10 +532,12 @@ HTML_PAGE = r"""<!DOCTYPE html>
           missing = true;
         }
         if (missing) {
-          toast.textContent = 'Enter your name & valid email above to verify.';
+          toast.textContent = 'Name & valid email required to verify this entry.';
           (!verifierName ? nameInput : emailInput).focus();
           return;
         }
+        localStorage.setItem('zp_verifier_name', verifierName);
+        localStorage.setItem('zp_verifier_email', verifierEmail);
       }
 
       const buttons = card.querySelectorAll('button');
@@ -582,14 +575,6 @@ HTML_PAGE = r"""<!DOCTYPE html>
         buttons.forEach(b => b.disabled = false);
       }
     }
-
-    // Persist verifier identity locally across page refreshes
-    const nameEl = document.getElementById('verifier-name');
-    const emailEl = document.getElementById('verifier-email');
-    nameEl.value = localStorage.getItem('zp_verifier_name') || '';
-    emailEl.value = localStorage.getItem('zp_verifier_email') || '';
-    nameEl.addEventListener('input', () => localStorage.setItem('zp_verifier_name', nameEl.value));
-    emailEl.addEventListener('input', () => localStorage.setItem('zp_verifier_email', emailEl.value));
 
     ['source-filter', 'status-filter', 'topic-filter'].forEach(id => {
       document.getElementById(id).addEventListener('change', render);
