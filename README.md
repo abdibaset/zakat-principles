@@ -4,7 +4,7 @@ An open-source database of verbatim primary Islamic texts on Zakat—the Quran, 
 
 ## Principles
 
-- **Verbatim & Citable:** Entries include exact source references (surah/verse, hadith number, or volume/page) and permanent URL paths (e.g. `/quran/2/43`, `/bukhari/24/1`, `/ibn-al-mundhir/al-ijma/1`). Arabic text is included where necessary alongside English.
+- **Verbatim & Citable:** Entries include exact source references (surah/verse, hadith number, or volume/page) and permanent URL paths (e.g. `/quran/2/43`, `/bukhari/24/1`, `/ibn-al-mundhir/kitab-al-ijma/1`). Arabic text is included where necessary alongside English.
 - **Open Verification:** Each source lives as a structured JSON file under `data/sources/`, making corrections and reviews easy to track via Pull Requests.
 - **Fast Search:** Compiles into a single portable SQLite database (`dist/zakat.db`) with full-text search across English and Arabic.
 - **Clean Licensing:** Only public-domain or openly licensed texts are stored verbatim. Copyrighted works are referenced by citation only unless redistribution is permitted.
@@ -24,7 +24,7 @@ data/
     │   └── <collection>.json          (e.g. sahih-bukhari.json)
     └── scholars/
         └── <scholar>/
-            └── <book>.json            (e.g. ibn-al-mundhir/al-ijma.json)
+            └── <book>.json            (e.g. ibn-al-mundhir/kitab-al-ijma.json)
 ```
 
 ## Quick Start
