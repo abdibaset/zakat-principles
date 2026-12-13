@@ -6,27 +6,759 @@
   "author_ar": null,
   "author_death_ah": null,
   "tier": "quran",
-  "license": "Public Domain (Arabic); verify translation license per entry",
-  "edition_info": "To be verified against Tanzil.net Uthmani text",
-  "source_url": "https://tanzil.net",
-  "description_en": "Quranic verses establishing the obligation, recipients, and principles of Zakat.",
+  "license": "Public Domain (Arabic Uthmani text); Saheeh International English translation via AlQuran Cloud API",
+  "edition_info": "Tanzil / Uthmani script (quran-uthmani) & Saheeh International (en.sahih)",
+  "source_url": "https://alquran.cloud/api",
+  "description_en": "All 30 explicit Zakat verses in the Quran plus 9 foundational Zakat-ruling verses (gold/silver, harvest, trade earnings, collection, and the eight recipients).",
   "entries": [
     {
-      "section": "Surah Al-Baqarah",
+      "section": "Surah Al-Baqara",
       "entry_number": "2:43",
       "permalink": "/quran/2/43",
-      "reference_en": "Quran 2:43 (Al-Baqarah)",
-      "reference_ar": "سورة البقرة: ٤٣",
+      "reference_en": "Quran 2:43 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 43",
       "volume": null,
       "page": null,
       "english_text": "And establish prayer and give zakah and bow with those who bow [in worship and obedience].",
-      "arabic_text": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَارْكَعُوا مَعَ الرَّاكِعِينَ",
-      "translator": "Saheeh International (placeholder — verify open license before public release)",
+      "arabic_text": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱرْكَعُوا۟ مَعَ ٱلرَّٰكِعِينَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
       "status": "quran",
       "grading_source": "Quran (Mutawatir)",
       "verified": false,
-      "topics": ["kitab-al-zakah"],
-      "notes": "Starter seed entry. Verify directly against Tanzil Uthmani export in Phase 2."
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Baqara",
+      "entry_number": "2:83",
+      "permalink": "/quran/2/83",
+      "reference_en": "Quran 2:83 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 83",
+      "volume": null,
+      "page": null,
+      "english_text": "And [recall] when We took the covenant from the Children of Israel, [enjoining upon them], \"Do not worship except Allah; and to parents do good and to relatives, orphans, and the needy. And speak to people good [words] and establish prayer and give zakah.\" Then you turned away, except a few of you, and you were refusing.",
+      "arabic_text": "وَإِذْ أَخَذْنَا مِيثَٰقَ بَنِىٓ إِسْرَٰٓءِيلَ لَا تَعْبُدُونَ إِلَّا ٱللَّهَ وَبِٱلْوَٰلِدَيْنِ إِحْسَانًۭا وَذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَقُولُوا۟ لِلنَّاسِ حُسْنًۭا وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ثُمَّ تَوَلَّيْتُمْ إِلَّا قَلِيلًۭا مِّنكُمْ وَأَنتُم مُّعْرِضُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Baqara",
+      "entry_number": "2:110",
+      "permalink": "/quran/2/110",
+      "reference_en": "Quran 2:110 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 110",
+      "volume": null,
+      "page": null,
+      "english_text": "And establish prayer and give zakah, and whatever good you put forward for yourselves - you will find it with Allah. Indeed, Allah of what you do, is Seeing.",
+      "arabic_text": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ ۗ إِنَّ ٱللَّهَ بِمَا تَعْمَلُونَ بَصِيرٌۭ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Baqara",
+      "entry_number": "2:177",
+      "permalink": "/quran/2/177",
+      "reference_en": "Quran 2:177 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 177",
+      "volume": null,
+      "page": null,
+      "english_text": "Righteousness is not that you turn your faces toward the east or the west, but [true] righteousness is [in] one who believes in Allah, the Last Day, the angels, the Book, and the prophets and gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and who] establishes prayer and gives zakah; [those who] fulfill their promise when they promise; and [those who] are patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.",
+      "arabic_text": "۞ لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّۦنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَٰهَدُوا۟ ۖ وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ ۗ أُو۟لَٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ ۖ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah",
+        "ahl-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Baqara",
+      "entry_number": "2:267",
+      "permalink": "/quran/2/267",
+      "reference_en": "Quran 2:267 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 267",
+      "volume": null,
+      "page": null,
+      "english_text": "O you who have believed, spend from the good things which you have earned and from that which We have produced for you from the earth. And do not aim toward the defective therefrom, spending [from that] while you would not take it [yourself] except with closed eyes. And know that Allah is Free of need and Praiseworthy.",
+      "arabic_text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَنفِقُوا۟ مِن طَيِّبَٰتِ مَا كَسَبْتُمْ وَمِمَّآ أَخْرَجْنَا لَكُم مِّنَ ٱلْأَرْضِ ۖ وَلَا تَيَمَّمُوا۟ ٱلْخَبِيثَ مِنْهُ تُنفِقُونَ وَلَسْتُم بِـَٔاخِذِيهِ إِلَّآ أَن تُغْمِضُوا۟ فِيهِ ۚ وَٱعْلَمُوٓا۟ أَنَّ ٱللَّهَ غَنِىٌّ حَمِيدٌ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "zakat-al-urud",
+        "zakat-al-hubub-wal-thimar"
+      ],
+      "notes": "Cited in classical fiqh for Zakah on trade earnings and produce of the earth."
+    },
+    {
+      "section": "Surah Al-Baqara",
+      "entry_number": "2:277",
+      "permalink": "/quran/2/277",
+      "reference_en": "Quran 2:277 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 277",
+      "volume": null,
+      "page": null,
+      "english_text": "Indeed, those who believe and do righteous deeds and establish prayer and give zakah will have their reward with their Lord, and there will be no fear concerning them, nor will they grieve.",
+      "arabic_text": "إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ لَهُمْ أَجْرُهُمْ عِندَ رَبِّهِمْ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah An-Nisaa",
+      "entry_number": "4:77",
+      "permalink": "/quran/4/77",
+      "reference_en": "Quran 4:77 (An-Nisaa)",
+      "reference_ar": "سُورَةُ النِّسَاءِ: 77",
+      "volume": null,
+      "page": null,
+      "english_text": "Have you not seen those who were told, \"Restrain your hands [from fighting] and establish prayer and give zakah\"? But then when fighting was ordained for them, at once a party of them feared men as they fear Allah or with [even] greater fear. They said, \"Our Lord, why have You decreed upon us fighting? If only You had postponed [it for] us for a short time.\" Say, The enjoyment of this world is little, and the Hereafter is better for he who fears Allah. And injustice will not be done to you, [even] as much as a thread [inside a date seed].\"",
+      "arabic_text": "أَلَمْ تَرَ إِلَى ٱلَّذِينَ قِيلَ لَهُمْ كُفُّوٓا۟ أَيْدِيَكُمْ وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ فَلَمَّا كُتِبَ عَلَيْهِمُ ٱلْقِتَالُ إِذَا فَرِيقٌۭ مِّنْهُمْ يَخْشَوْنَ ٱلنَّاسَ كَخَشْيَةِ ٱللَّهِ أَوْ أَشَدَّ خَشْيَةًۭ ۚ وَقَالُوا۟ رَبَّنَا لِمَ كَتَبْتَ عَلَيْنَا ٱلْقِتَالَ لَوْلَآ أَخَّرْتَنَآ إِلَىٰٓ أَجَلٍۢ قَرِيبٍۢ ۗ قُلْ مَتَٰعُ ٱلدُّنْيَا قَلِيلٌۭ وَٱلْءَاخِرَةُ خَيْرٌۭ لِّمَنِ ٱتَّقَىٰ وَلَا تُظْلَمُونَ فَتِيلًا",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah An-Nisaa",
+      "entry_number": "4:162",
+      "permalink": "/quran/4/162",
+      "reference_en": "Quran 4:162 (An-Nisaa)",
+      "reference_ar": "سُورَةُ النِّسَاءِ: 162",
+      "volume": null,
+      "page": null,
+      "english_text": "But those firm in knowledge among them and the believers believe in what has been revealed to you, [O Muhammad], and what was revealed before you. And the establishers of prayer [especially] and the givers of zakah and the believers in Allah and the Last Day - those We will give a great reward.",
+      "arabic_text": "لَّٰكِنِ ٱلرَّٰسِخُونَ فِى ٱلْعِلْمِ مِنْهُمْ وَٱلْمُؤْمِنُونَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ ۚ وَٱلْمُقِيمِينَ ٱلصَّلَوٰةَ ۚ وَٱلْمُؤْتُونَ ٱلزَّكَوٰةَ وَٱلْمُؤْمِنُونَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ أُو۟لَٰٓئِكَ سَنُؤْتِيهِمْ أَجْرًا عَظِيمًا",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Maaida",
+      "entry_number": "5:12",
+      "permalink": "/quran/5/12",
+      "reference_en": "Quran 5:12 (Al-Maaida)",
+      "reference_ar": "سُورَةُ المَائـِدَةِ: 12",
+      "volume": null,
+      "page": null,
+      "english_text": "And Allah had already taken a covenant from the Children of Israel, and We delegated from among them twelve leaders. And Allah said, \"I am with you. If you establish prayer and give zakah and believe in My messengers and support them and loan Allah a goodly loan, I will surely remove from you your misdeeds and admit you to gardens beneath which rivers flow. But whoever of you disbelieves after that has certainly strayed from the soundness of the way.\"",
+      "arabic_text": "۞ وَلَقَدْ أَخَذَ ٱللَّهُ مِيثَٰقَ بَنِىٓ إِسْرَٰٓءِيلَ وَبَعَثْنَا مِنْهُمُ ٱثْنَىْ عَشَرَ نَقِيبًۭا ۖ وَقَالَ ٱللَّهُ إِنِّى مَعَكُمْ ۖ لَئِنْ أَقَمْتُمُ ٱلصَّلَوٰةَ وَءَاتَيْتُمُ ٱلزَّكَوٰةَ وَءَامَنتُم بِرُسُلِى وَعَزَّرْتُمُوهُمْ وَأَقْرَضْتُمُ ٱللَّهَ قَرْضًا حَسَنًۭا لَّأُكَفِّرَنَّ عَنكُمْ سَيِّـَٔاتِكُمْ وَلَأُدْخِلَنَّكُمْ جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ ۚ فَمَن كَفَرَ بَعْدَ ذَٰلِكَ مِنكُمْ فَقَدْ ضَلَّ سَوَآءَ ٱلسَّبِيلِ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Maaida",
+      "entry_number": "5:55",
+      "permalink": "/quran/5/55",
+      "reference_en": "Quran 5:55 (Al-Maaida)",
+      "reference_ar": "سُورَةُ المَائـِدَةِ: 55",
+      "volume": null,
+      "page": null,
+      "english_text": "Your ally is none but Allah and [therefore] His Messenger and those who have believed - those who establish prayer and give zakah, and they bow [in worship].",
+      "arabic_text": "إِنَّمَا وَلِيُّكُمُ ٱللَّهُ وَرَسُولُهُۥ وَٱلَّذِينَ ءَامَنُوا۟ ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَهُمْ رَٰكِعُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-An'aam",
+      "entry_number": "6:141",
+      "permalink": "/quran/6/141",
+      "reference_en": "Quran 6:141 (Al-An'aam)",
+      "reference_ar": "سُورَةُ الأَنۡعَامِ: 141",
+      "volume": null,
+      "page": null,
+      "english_text": "And He it is who causes gardens to grow, [both] trellised and untrellised, and palm trees and crops of different [kinds of] food and olives and pomegranates, similar and dissimilar. Eat of [each of] its fruit when it yields and give its due [zakah] on the day of its harvest. And be not excessive. Indeed, He does not like those who commit excess.",
+      "arabic_text": "۞ وَهُوَ ٱلَّذِىٓ أَنشَأَ جَنَّٰتٍۢ مَّعْرُوشَٰتٍۢ وَغَيْرَ مَعْرُوشَٰتٍۢ وَٱلنَّخْلَ وَٱلزَّرْعَ مُخْتَلِفًا أُكُلُهُۥ وَٱلزَّيْتُونَ وَٱلرُّمَّانَ مُتَشَٰبِهًۭا وَغَيْرَ مُتَشَٰبِهٍۢ ۚ كُلُوا۟ مِن ثَمَرِهِۦٓ إِذَآ أَثْمَرَ وَءَاتُوا۟ حَقَّهُۥ يَوْمَ حَصَادِهِۦ ۖ وَلَا تُسْرِفُوٓا۟ ۚ إِنَّهُۥ لَا يُحِبُّ ٱلْمُسْرِفِينَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "zakat-al-hubub-wal-thimar"
+      ],
+      "notes": "Foundational verse for Zakah on agricultural produce at harvest."
+    },
+    {
+      "section": "Surah Al-A'raaf",
+      "entry_number": "7:156",
+      "permalink": "/quran/7/156",
+      "reference_en": "Quran 7:156 (Al-A'raaf)",
+      "reference_ar": "سُورَةُ الأَعۡرَافِ: 156",
+      "volume": null,
+      "page": null,
+      "english_text": "And decree for us in this world [that which is] good and [also] in the Hereafter; indeed, we have turned back to You.\" [Allah] said, \"My punishment - I afflict with it whom I will, but My mercy encompasses all things.\" So I will decree it [especially] for those who fear Me and give zakah and those who believe in Our verses -",
+      "arabic_text": "۞ وَٱكْتُبْ لَنَا فِى هَٰذِهِ ٱلدُّنْيَا حَسَنَةًۭ وَفِى ٱلْءَاخِرَةِ إِنَّا هُدْنَآ إِلَيْكَ ۚ قَالَ عَذَابِىٓ أُصِيبُ بِهِۦ مَنْ أَشَآءُ ۖ وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍۢ ۚ فَسَأَكْتُبُهَا لِلَّذِينَ يَتَّقُونَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَٱلَّذِينَ هُم بِـَٔايَٰتِنَا يُؤْمِنُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah At-Tawba",
+      "entry_number": "9:5",
+      "permalink": "/quran/9/5",
+      "reference_en": "Quran 9:5 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 5",
+      "volume": null,
+      "page": null,
+      "english_text": "And when the sacred months have passed, then kill the polytheists wherever you find them and capture them and besiege them and sit in wait for them at every place of ambush. But if they should repent, establish prayer, and give zakah, let them [go] on their way. Indeed, Allah is Forgiving and Merciful.",
+      "arabic_text": "فَإِذَا ٱنسَلَخَ ٱلْأَشْهُرُ ٱلْحُرُمُ فَٱقْتُلُوا۟ ٱلْمُشْرِكِينَ حَيْثُ وَجَدتُّمُوهُمْ وَخُذُوهُمْ وَٱحْصُرُوهُمْ وَٱقْعُدُوا۟ لَهُمْ كُلَّ مَرْصَدٍۢ ۚ فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَخَلُّوا۟ سَبِيلَهُمْ ۚ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۭ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah At-Tawba",
+      "entry_number": "9:11",
+      "permalink": "/quran/9/11",
+      "reference_en": "Quran 9:11 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 11",
+      "volume": null,
+      "page": null,
+      "english_text": "But if they repent, establish prayer, and give zakah, then they are your brothers in religion; and We detail the verses for a people who know.",
+      "arabic_text": "فَإِن تَابُوا۟ وَأَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ فَإِخْوَٰنُكُمْ فِى ٱلدِّينِ ۗ وَنُفَصِّلُ ٱلْءَايَٰتِ لِقَوْمٍۢ يَعْلَمُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah At-Tawba",
+      "entry_number": "9:18",
+      "permalink": "/quran/9/18",
+      "reference_en": "Quran 9:18 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 18",
+      "volume": null,
+      "page": null,
+      "english_text": "The mosques of Allah are only to be maintained by those who believe in Allah and the Last Day and establish prayer and give zakah and do not fear except Allah, for it is expected that those will be of the [rightly] guided.",
+      "arabic_text": "إِنَّمَا يَعْمُرُ مَسَٰجِدَ ٱللَّهِ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَلَمْ يَخْشَ إِلَّا ٱللَّهَ ۖ فَعَسَىٰٓ أُو۟لَٰٓئِكَ أَن يَكُونُوا۟ مِنَ ٱلْمُهْتَدِينَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah At-Tawba",
+      "entry_number": "9:34",
+      "permalink": "/quran/9/34",
+      "reference_en": "Quran 9:34 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 34",
+      "volume": null,
+      "page": null,
+      "english_text": "O you who have believed, indeed many of the scholars and the monks devour the wealth of people unjustly and avert [them] from the way of Allah. And those who hoard gold and silver and spend it not in the way of Allah - give them tidings of a painful punishment.",
+      "arabic_text": "۞ يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِنَّ كَثِيرًۭا مِّنَ ٱلْأَحْبَارِ وَٱلرُّهْبَانِ لَيَأْكُلُونَ أَمْوَٰلَ ٱلنَّاسِ بِٱلْبَٰطِلِ وَيَصُدُّونَ عَن سَبِيلِ ٱللَّهِ ۗ وَٱلَّذِينَ يَكْنِزُونَ ٱلذَّهَبَ وَٱلْفِضَّةَ وَلَا يُنفِقُونَهَا فِى سَبِيلِ ٱللَّهِ فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍۢ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "zakat-al-naqdayn",
+        "kitab-al-zakah"
+      ],
+      "notes": "Foundational warning against hoarding gold and silver without paying their due."
+    },
+    {
+      "section": "Surah At-Tawba",
+      "entry_number": "9:35",
+      "permalink": "/quran/9/35",
+      "reference_en": "Quran 9:35 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 35",
+      "volume": null,
+      "page": null,
+      "english_text": "The Day when it will be heated in the fire of Hell and seared therewith will be their foreheads, their flanks, and their backs, [it will be said], \"This is what you hoarded for yourselves, so taste what you used to hoard.\"",
+      "arabic_text": "يَوْمَ يُحْمَىٰ عَلَيْهَا فِى نَارِ جَهَنَّمَ فَتُكْوَىٰ بِهَا جِبَاهُهُمْ وَجُنُوبُهُمْ وَظُهُورُهُمْ ۖ هَٰذَا مَا كَنَزْتُمْ لِأَنفُسِكُمْ فَذُوقُوا۟ مَا كُنتُمْ تَكْنِزُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "zakat-al-naqdayn",
+        "kitab-al-zakah"
+      ],
+      "notes": "Continuation of 9:34 regarding hoarding gold and silver."
+    },
+    {
+      "section": "Surah At-Tawba",
+      "entry_number": "9:60",
+      "permalink": "/quran/9/60",
+      "reference_en": "Quran 9:60 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 60",
+      "volume": null,
+      "page": null,
+      "english_text": "Zakah expenditures are only for the poor and for the needy and for those employed to collect [zakah] and for bringing hearts together [for Islam] and for freeing captives [or slaves] and for those in debt and for the cause of Allah and for the [stranded] traveler - an obligation [imposed] by Allah. And Allah is Knowing and Wise.",
+      "arabic_text": "۞ إِنَّمَا ٱلصَّدَقَٰتُ لِلْفُقَرَآءِ وَٱلْمَسَٰكِينِ وَٱلْعَٰمِلِينَ عَلَيْهَا وَٱلْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِى ٱلرِّقَابِ وَٱلْغَٰرِمِينَ وَفِى سَبِيلِ ٱللَّهِ وَٱبْنِ ٱلسَّبِيلِ ۖ فَرِيضَةًۭ مِّنَ ٱللَّهِ ۗ وَٱللَّهُ عَلِيمٌ حَكِيمٌۭ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "ahl-al-zakah"
+      ],
+      "notes": "Establishes the eight eligible categories of Zakah recipients."
+    },
+    {
+      "section": "Surah At-Tawba",
+      "entry_number": "9:71",
+      "permalink": "/quran/9/71",
+      "reference_en": "Quran 9:71 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 71",
+      "volume": null,
+      "page": null,
+      "english_text": "The believing men and believing women are allies of one another. They enjoin what is right and forbid what is wrong and establish prayer and give zakah and obey Allah and His Messenger. Those - Allah will have mercy upon them. Indeed, Allah is Exalted in Might and Wise.",
+      "arabic_text": "وَٱلْمُؤْمِنُونَ وَٱلْمُؤْمِنَٰتُ بَعْضُهُمْ أَوْلِيَآءُ بَعْضٍۢ ۚ يَأْمُرُونَ بِٱلْمَعْرُوفِ وَيَنْهَوْنَ عَنِ ٱلْمُنكَرِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَيُطِيعُونَ ٱللَّهَ وَرَسُولَهُۥٓ ۚ أُو۟لَٰٓئِكَ سَيَرْحَمُهُمُ ٱللَّهُ ۗ إِنَّ ٱللَّهَ عَزِيزٌ حَكِيمٌۭ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah At-Tawba",
+      "entry_number": "9:103",
+      "permalink": "/quran/9/103",
+      "reference_en": "Quran 9:103 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 103",
+      "volume": null,
+      "page": null,
+      "english_text": "Take, [O, Muhammad], from their wealth a charity by which you purify them and cause them increase, and invoke [Allah 's blessings] upon them. Indeed, your invocations are reassurance for them. And Allah is Hearing and Knowing.",
+      "arabic_text": "خُذْ مِنْ أَمْوَٰلِهِمْ صَدَقَةًۭ تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا وَصَلِّ عَلَيْهِمْ ۖ إِنَّ صَلَوٰتَكَ سَكَنٌۭ لَّهُمْ ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah",
+        "ikhraj-al-zakah"
+      ],
+      "notes": "Command to collect Zakah from wealth as purification."
+    },
+    {
+      "section": "Surah Maryam",
+      "entry_number": "19:31",
+      "permalink": "/quran/19/31",
+      "reference_en": "Quran 19:31 (Maryam)",
+      "reference_ar": "سُورَةُ مَرۡيَمَ: 31",
+      "volume": null,
+      "page": null,
+      "english_text": "And He has made me blessed wherever I am and has enjoined upon me prayer and zakah as long as I remain alive",
+      "arabic_text": "وَجَعَلَنِى مُبَارَكًا أَيْنَ مَا كُنتُ وَأَوْصَٰنِى بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ مَا دُمْتُ حَيًّۭا",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Maryam",
+      "entry_number": "19:55",
+      "permalink": "/quran/19/55",
+      "reference_en": "Quran 19:55 (Maryam)",
+      "reference_ar": "سُورَةُ مَرۡيَمَ: 55",
+      "volume": null,
+      "page": null,
+      "english_text": "And he used to enjoin on his people prayer and zakah and was to his Lord pleasing.",
+      "arabic_text": "وَكَانَ يَأْمُرُ أَهْلَهُۥ بِٱلصَّلَوٰةِ وَٱلزَّكَوٰةِ وَكَانَ عِندَ رَبِّهِۦ مَرْضِيًّۭا",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Anbiyaa",
+      "entry_number": "21:73",
+      "permalink": "/quran/21/73",
+      "reference_en": "Quran 21:73 (Al-Anbiyaa)",
+      "reference_ar": "سُورَةُ الأَنبِيَاءِ: 73",
+      "volume": null,
+      "page": null,
+      "english_text": "And We made them leaders guiding by Our command. And We inspired to them the doing of good deeds, establishment of prayer, and giving of zakah; and they were worshippers of Us.",
+      "arabic_text": "وَجَعَلْنَٰهُمْ أَئِمَّةًۭ يَهْدُونَ بِأَمْرِنَا وَأَوْحَيْنَآ إِلَيْهِمْ فِعْلَ ٱلْخَيْرَٰتِ وَإِقَامَ ٱلصَّلَوٰةِ وَإِيتَآءَ ٱلزَّكَوٰةِ ۖ وَكَانُوا۟ لَنَا عَٰبِدِينَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Hajj",
+      "entry_number": "22:41",
+      "permalink": "/quran/22/41",
+      "reference_en": "Quran 22:41 (Al-Hajj)",
+      "reference_ar": "سُورَةُ الحَجِّ: 41",
+      "volume": null,
+      "page": null,
+      "english_text": "[And they are] those who, if We give them authority in the land, establish prayer and give zakah and enjoin what is right and forbid what is wrong. And to Allah belongs the outcome of [all] matters.",
+      "arabic_text": "ٱلَّذِينَ إِن مَّكَّنَّٰهُمْ فِى ٱلْأَرْضِ أَقَامُوا۟ ٱلصَّلَوٰةَ وَءَاتَوُا۟ ٱلزَّكَوٰةَ وَأَمَرُوا۟ بِٱلْمَعْرُوفِ وَنَهَوْا۟ عَنِ ٱلْمُنكَرِ ۗ وَلِلَّهِ عَٰقِبَةُ ٱلْأُمُورِ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Hajj",
+      "entry_number": "22:78",
+      "permalink": "/quran/22/78",
+      "reference_en": "Quran 22:78 (Al-Hajj)",
+      "reference_ar": "سُورَةُ الحَجِّ: 78",
+      "volume": null,
+      "page": null,
+      "english_text": "And strive for Allah with the striving due to Him. He has chosen you and has not placed upon you in the religion any difficulty. [It is] the religion of your father, Abraham. Allah named you \"Muslims\" before [in former scriptures] and in this [revelation] that the Messenger may be a witness over you and you may be witnesses over the people. So establish prayer and give zakah and hold fast to Allah. He is your protector; and excellent is the protector, and excellent is the helper.",
+      "arabic_text": "وَجَٰهِدُوا۟ فِى ٱللَّهِ حَقَّ جِهَادِهِۦ ۚ هُوَ ٱجْتَبَىٰكُمْ وَمَا جَعَلَ عَلَيْكُمْ فِى ٱلدِّينِ مِنْ حَرَجٍۢ ۚ مِّلَّةَ أَبِيكُمْ إِبْرَٰهِيمَ ۚ هُوَ سَمَّىٰكُمُ ٱلْمُسْلِمِينَ مِن قَبْلُ وَفِى هَٰذَا لِيَكُونَ ٱلرَّسُولُ شَهِيدًا عَلَيْكُمْ وَتَكُونُوا۟ شُهَدَآءَ عَلَى ٱلنَّاسِ ۚ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَٱعْتَصِمُوا۟ بِٱللَّهِ هُوَ مَوْلَىٰكُمْ ۖ فَنِعْمَ ٱلْمَوْلَىٰ وَنِعْمَ ٱلنَّصِيرُ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Muminoon",
+      "entry_number": "23:4",
+      "permalink": "/quran/23/4",
+      "reference_en": "Quran 23:4 (Al-Muminoon)",
+      "reference_ar": "سُورَةُ المُؤۡمِنُونَ: 4",
+      "volume": null,
+      "page": null,
+      "english_text": "And they who are observant of zakah",
+      "arabic_text": "وَٱلَّذِينَ هُمْ لِلزَّكَوٰةِ فَٰعِلُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah An-Noor",
+      "entry_number": "24:37",
+      "permalink": "/quran/24/37",
+      "reference_en": "Quran 24:37 (An-Noor)",
+      "reference_ar": "سُورَةُ النُّورِ: 37",
+      "volume": null,
+      "page": null,
+      "english_text": "[Are] men whom neither commerce nor sale distracts from the remembrance of Allah and performance of prayer and giving of zakah. They fear a Day in which the hearts and eyes will [fearfully] turn about -",
+      "arabic_text": "رِجَالٌۭ لَّا تُلْهِيهِمْ تِجَٰرَةٌۭ وَلَا بَيْعٌ عَن ذِكْرِ ٱللَّهِ وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ ۙ يَخَافُونَ يَوْمًۭا تَتَقَلَّبُ فِيهِ ٱلْقُلُوبُ وَٱلْأَبْصَٰرُ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah An-Noor",
+      "entry_number": "24:56",
+      "permalink": "/quran/24/56",
+      "reference_en": "Quran 24:56 (An-Noor)",
+      "reference_ar": "سُورَةُ النُّورِ: 56",
+      "volume": null,
+      "page": null,
+      "english_text": "And establish prayer and give zakah and obey the Messenger - that you may receive mercy.",
+      "arabic_text": "وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَأَطِيعُوا۟ ٱلرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah An-Naml",
+      "entry_number": "27:3",
+      "permalink": "/quran/27/3",
+      "reference_en": "Quran 27:3 (An-Naml)",
+      "reference_ar": "سُورَةُ النَّمۡلِ: 3",
+      "volume": null,
+      "page": null,
+      "english_text": "Who establish prayer and give zakah, and of the Hereafter they are certain [in faith].",
+      "arabic_text": "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلْءَاخِرَةِ هُمْ يُوقِنُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Ar-Room",
+      "entry_number": "30:39",
+      "permalink": "/quran/30/39",
+      "reference_en": "Quran 30:39 (Ar-Room)",
+      "reference_ar": "سُورَةُ الرُّومِ: 39",
+      "volume": null,
+      "page": null,
+      "english_text": "And whatever you give for interest to increase within the wealth of people will not increase with Allah. But what you give in zakah, desiring the countenance of Allah - those are the multipliers.",
+      "arabic_text": "وَمَآ ءَاتَيْتُم مِّن رِّبًۭا لِّيَرْبُوَا۟ فِىٓ أَمْوَٰلِ ٱلنَّاسِ فَلَا يَرْبُوا۟ عِندَ ٱللَّهِ ۖ وَمَآ ءَاتَيْتُم مِّن زَكَوٰةٍۢ تُرِيدُونَ وَجْهَ ٱللَّهِ فَأُو۟لَٰٓئِكَ هُمُ ٱلْمُضْعِفُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Luqman",
+      "entry_number": "31:4",
+      "permalink": "/quran/31/4",
+      "reference_en": "Quran 31:4 (Luqman)",
+      "reference_ar": "سُورَةُ لُقۡمَانَ: 4",
+      "volume": null,
+      "page": null,
+      "english_text": "Who establish prayer and give zakah, and they, of the Hereafter, are certain [in faith].",
+      "arabic_text": "ٱلَّذِينَ يُقِيمُونَ ٱلصَّلَوٰةَ وَيُؤْتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلْءَاخِرَةِ هُمْ يُوقِنُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Ahzaab",
+      "entry_number": "33:33",
+      "permalink": "/quran/33/33",
+      "reference_en": "Quran 33:33 (Al-Ahzaab)",
+      "reference_ar": "سُورَةُ الأَحۡزَابِ: 33",
+      "volume": null,
+      "page": null,
+      "english_text": "And abide in your houses and do not display yourselves as [was] the display of the former times of ignorance. And establish prayer and give zakah and obey Allah and His Messenger. Allah intends only to remove from you the impurity [of sin], O people of the [Prophet's] household, and to purify you with [extensive] purification.",
+      "arabic_text": "وَقَرْنَ فِى بُيُوتِكُنَّ وَلَا تَبَرَّجْنَ تَبَرُّجَ ٱلْجَٰهِلِيَّةِ ٱلْأُولَىٰ ۖ وَأَقِمْنَ ٱلصَّلَوٰةَ وَءَاتِينَ ٱلزَّكَوٰةَ وَأَطِعْنَ ٱللَّهَ وَرَسُولَهُۥٓ ۚ إِنَّمَا يُرِيدُ ٱللَّهُ لِيُذْهِبَ عَنكُمُ ٱلرِّجْسَ أَهْلَ ٱلْبَيْتِ وَيُطَهِّرَكُمْ تَطْهِيرًۭا",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Fussilat",
+      "entry_number": "41:7",
+      "permalink": "/quran/41/7",
+      "reference_en": "Quran 41:7 (Fussilat)",
+      "reference_ar": "سُورَةُ فُصِّلَتۡ: 7",
+      "volume": null,
+      "page": null,
+      "english_text": "Those who do not give zakah, and in the Hereafter they are disbelievers.",
+      "arabic_text": "ٱلَّذِينَ لَا يُؤْتُونَ ٱلزَّكَوٰةَ وَهُم بِٱلْءَاخِرَةِ هُمْ كَٰفِرُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Adh-Dhaariyat",
+      "entry_number": "51:19",
+      "permalink": "/quran/51/19",
+      "reference_en": "Quran 51:19 (Adh-Dhaariyat)",
+      "reference_ar": "سُورَةُ الذَّارِيَاتِ: 19",
+      "volume": null,
+      "page": null,
+      "english_text": "And from their properties was [given] the right of the [needy] petitioner and the deprived.",
+      "arabic_text": "وَفِىٓ أَمْوَٰلِهِمْ حَقٌّۭ لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah",
+        "ahl-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Mujaadila",
+      "entry_number": "58:13",
+      "permalink": "/quran/58/13",
+      "reference_en": "Quran 58:13 (Al-Mujaadila)",
+      "reference_ar": "سُورَةُ المُجَادلَةِ: 13",
+      "volume": null,
+      "page": null,
+      "english_text": "Have you feared to present before your consultation charities? Then when you do not and Allah has forgiven you, then [at least] establish prayer and give zakah and obey Allah and His Messenger. And Allah is Acquainted with what you do.",
+      "arabic_text": "ءَأَشْفَقْتُمْ أَن تُقَدِّمُوا۟ بَيْنَ يَدَىْ نَجْوَىٰكُمْ صَدَقَٰتٍۢ ۚ فَإِذْ لَمْ تَفْعَلُوا۟ وَتَابَ ٱللَّهُ عَلَيْكُمْ فَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَأَطِيعُوا۟ ٱللَّهَ وَرَسُولَهُۥ ۚ وَٱللَّهُ خَبِيرٌۢ بِمَا تَعْمَلُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Ma'aarij",
+      "entry_number": "70:24",
+      "permalink": "/quran/70/24",
+      "reference_en": "Quran 70:24 (Al-Ma'aarij)",
+      "reference_ar": "سُورَةُ المَعَارِجِ: 24",
+      "volume": null,
+      "page": null,
+      "english_text": "And those within whose wealth is a known right",
+      "arabic_text": "وَٱلَّذِينَ فِىٓ أَمْوَٰلِهِمْ حَقٌّۭ مَّعْلُومٌۭ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah",
+        "ahl-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Ma'aarij",
+      "entry_number": "70:25",
+      "permalink": "/quran/70/25",
+      "reference_en": "Quran 70:25 (Al-Ma'aarij)",
+      "reference_ar": "سُورَةُ المَعَارِجِ: 25",
+      "volume": null,
+      "page": null,
+      "english_text": "For the petitioner and the deprived -",
+      "arabic_text": "لِّلسَّآئِلِ وَٱلْمَحْرُومِ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah",
+        "ahl-al-zakah"
+      ],
+      "notes": "Continuation of 70:24."
+    },
+    {
+      "section": "Surah Al-Muzzammil",
+      "entry_number": "73:20",
+      "permalink": "/quran/73/20",
+      "reference_en": "Quran 73:20 (Al-Muzzammil)",
+      "reference_ar": "سُورَةُ المُزَّمِّلِ: 20",
+      "volume": null,
+      "page": null,
+      "english_text": "Indeed, your Lord knows, [O Muhammad], that you stand [in prayer] almost two thirds of the night or half of it or a third of it, and [so do] a group of those with you. And Allah determines [the extent of] the night and the day. He has known that you [Muslims] will not be able to do it and has turned to you in forgiveness, so recite what is easy [for you] of the Qur'an. He has known that there will be among you those who are ill and others traveling throughout the land seeking [something] of the bounty of Allah and others fighting for the cause of Allah. So recite what is easy from it and establish prayer and give zakah and loan Allah a goodly loan. And whatever good you put forward for yourselves - you will find it with Allah. It is better and greater in reward. And seek forgiveness of Allah. Indeed, Allah is Forgiving and Merciful.",
+      "arabic_text": "۞ إِنَّ رَبَّكَ يَعْلَمُ أَنَّكَ تَقُومُ أَدْنَىٰ مِن ثُلُثَىِ ٱلَّيْلِ وَنِصْفَهُۥ وَثُلُثَهُۥ وَطَآئِفَةٌۭ مِّنَ ٱلَّذِينَ مَعَكَ ۚ وَٱللَّهُ يُقَدِّرُ ٱلَّيْلَ وَٱلنَّهَارَ ۚ عَلِمَ أَن لَّن تُحْصُوهُ فَتَابَ عَلَيْكُمْ ۖ فَٱقْرَءُوا۟ مَا تَيَسَّرَ مِنَ ٱلْقُرْءَانِ ۚ عَلِمَ أَن سَيَكُونُ مِنكُم مَّرْضَىٰ ۙ وَءَاخَرُونَ يَضْرِبُونَ فِى ٱلْأَرْضِ يَبْتَغُونَ مِن فَضْلِ ٱللَّهِ ۙ وَءَاخَرُونَ يُقَٰتِلُونَ فِى سَبِيلِ ٱللَّهِ ۖ فَٱقْرَءُوا۟ مَا تَيَسَّرَ مِنْهُ ۚ وَأَقِيمُوا۟ ٱلصَّلَوٰةَ وَءَاتُوا۟ ٱلزَّكَوٰةَ وَأَقْرِضُوا۟ ٱللَّهَ قَرْضًا حَسَنًۭا ۚ وَمَا تُقَدِّمُوا۟ لِأَنفُسِكُم مِّنْ خَيْرٍۢ تَجِدُوهُ عِندَ ٱللَّهِ هُوَ خَيْرًۭا وَأَعْظَمَ أَجْرًۭا ۚ وَٱسْتَغْفِرُوا۟ ٱللَّهَ ۖ إِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌۢ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
+    },
+    {
+      "section": "Surah Al-Bayyina",
+      "entry_number": "98:5",
+      "permalink": "/quran/98/5",
+      "reference_en": "Quran 98:5 (Al-Bayyina)",
+      "reference_ar": "سُورَةُ البَيِّنَةِ: 5",
+      "volume": null,
+      "page": null,
+      "english_text": "And they were not commanded except to worship Allah, [being] sincere to Him in religion, inclining to truth, and to establish prayer and to give zakah. And that is the correct religion.",
+      "arabic_text": "وَمَآ أُمِرُوٓا۟ إِلَّا لِيَعْبُدُوا۟ ٱللَّهَ مُخْلِصِينَ لَهُ ٱلدِّينَ حُنَفَآءَ وَيُقِيمُوا۟ ٱلصَّلَوٰةَ وَيُؤْتُوا۟ ٱلزَّكَوٰةَ ۚ وَذَٰلِكَ دِينُ ٱلْقَيِّمَةِ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": null
     }
   ]
 }
