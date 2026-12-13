@@ -7,6 +7,8 @@ import json
 import sys
 from pathlib import Path
 
+from build_db import is_valid_email
+
 ROOT = Path(__file__).resolve().parent.parent
 TOPICS_PATH = ROOT / "data" / "topics.json"
 SOURCES_DIR = ROOT / "data" / "sources"
@@ -94,7 +96,7 @@ def audit() -> int:
                 vby = entry.get("verified_by") or {}
                 v_name = (vby.get("name") or "").strip() if isinstance(vby, dict) else ""
                 v_email = (vby.get("email") or "").strip() if isinstance(vby, dict) else ""
-                if not v_name or not v_email or "@" not in v_email:
+                if not v_name or not is_valid_email(v_email):
                     errors.append(
                         f"{rel} [{entry_id}]: marked verified without valid verified_by.name and verified_by.email"
                     )

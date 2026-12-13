@@ -22,6 +22,20 @@ ARABIC_DIACRITICS_RE = re.compile(
     r"[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06DC\u06DF-\u06E8\u06EA-\u06ED\u0640]"
 )
 
+EMAIL_RE = re.compile(
+    r"^[A-Za-z0-9](?:[A-Za-z0-9._%+-]{0,62}[A-Za-z0-9])?@"
+    r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?"
+    r"(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)*"
+    r"\.[A-Za-z]{2,}$"
+)
+
+
+def is_valid_email(email: str) -> bool:
+    """Validate email format (syntax, no consecutive dots, valid domain and TLD)."""
+    if not email or len(email) > 254 or ".." in email:
+        return False
+    return bool(EMAIL_RE.match(email))
+
 
 def normalize_arabic(text: str) -> str:
     """Strip diacritics and normalize common Arabic letter variants for search."""
@@ -127,10 +141,10 @@ def build() -> None:
             verifier_email = (verified_by.get("email") or "").strip() or None
             verified_at = (verified_by.get("verified_at") or "").strip() or None
 
-            if is_verified and (not verifier_name or not verifier_email):
+            if is_verified and (not verifier_name or not verifier_email or not is_valid_email(verifier_email)):
                 raise SystemExit(
                     f"Verified entry {entry_id} in {source_path} must include "
-                    f"verified_by.name and verified_by.email"
+                    f"verified_by.name and a valid verified_by.email"
                 )
 
             conn.execute(

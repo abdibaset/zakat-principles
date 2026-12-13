@@ -13,9 +13,7 @@ from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from build_db import ROOT, SOURCES_DIR, TOPICS_PATH, build as rebuild_db
-
-EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
+from build_db import ROOT, SOURCES_DIR, TOPICS_PATH, build as rebuild_db, is_valid_email
 
 HTML_PAGE = r"""<!DOCTYPE html>
 <html lang="en">
@@ -521,15 +519,17 @@ HTML_PAGE = r"""<!DOCTYPE html>
       nameInput.classList.remove('invalid');
       emailInput.classList.remove('invalid');
 
+      const emailRegex = /^[A-Za-z0-9](?:[A-Za-z0-9._%+-]{0,62}[A-Za-z0-9])?@[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)*\.[A-Za-z]{2,}$/;
+
       if (verifiedValue) {
         let missing = false;
         if (!verifierName) { nameInput.classList.add('invalid'); missing = true; }
-        if (!verifierEmail || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(verifierEmail)) {
+        if (!verifierEmail || verifierEmail.length > 254 || verifierEmail.includes('..') || !emailRegex.test(verifierEmail)) {
           emailInput.classList.add('invalid');
           missing = true;
         }
         if (missing) {
-          toast.textContent = 'Name & valid email required to verify this entry.';
+          toast.textContent = 'Enter your name and a valid email (e.g. name@example.com) to verify.';
           (!verifierName ? nameInput : emailInput).focus();
           return;
         }
@@ -647,8 +647,8 @@ def update_entry(
     if verified:
         if not clean_name:
             raise ValueError("Verifier name is required to mark an entry verified.")
-        if not clean_email or not EMAIL_RE.match(clean_email):
-            raise ValueError("A valid verifier email is required to mark an entry verified.")
+        if not clean_email or not is_valid_email(clean_email):
+            raise ValueError("A valid verifier email (e.g. name@example.com) is required to mark an entry verified.")
 
     for path in sorted(SOURCES_DIR.rglob("*.json")):
         src = json.loads(path.read_text(encoding="utf-8"))
