@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "obligation",
+    "name_en": "Obligation & Virtue of Zakat",
+    "name_ar": "وجوب الزكاة وفضلها",
+    "description_en": "Foundational proofs establishing Zakat as a pillar of Islam and warnings against withholding it."
+  },
+  {
+    "slug": "conditions",
+    "name_en": "Conditions of Obligation",
+    "name_ar": "شروط وجوب الزكاة",
+    "description_en": "Islam, freedom, full ownership, reaching nisab, and passage of a lunar year (hawl)."
+  },
+  {
+    "slug": "nisab",
+    "name_en": "Nisab (Minimum Threshold)",
+    "name_ar": "النصاب",
+    "description_en": "Minimum zakatable wealth thresholds for gold, silver, cash, livestock, and crops."
+  },
+  {
+    "slug": "hawl",
+    "name_en": "Hawl (One Lunar Year)",
+    "name_ar": "الحول",
+    "description_en": "Completion of one lunar year on zakatable wealth and its exceptions (e.g. crops, rikaz)."
+  },
+  {
+    "slug": "gold_silver",
+    "name_en": "Gold, Silver & Jewelry",
+    "name_ar": "الذهب والفضة والحلي",
+    "description_en": "Rulings on gold, silver bullion, coins, and personal jewelry."
+  },
+  {
+    "slug": "cash_currency",
+    "name_en": "Cash & Paper Currency",
+    "name_ar": "النقود والأوراق المالية",
+    "description_en": "Rulings on fiat money, savings accounts, and bank balances."
+  },
+  {
+    "slug": "trade_goods",
+    "name_en": "Trade Goods & Business Inventory",
+    "name_ar": "عروض التجارة",
+    "description_en": "Valuation and Zakat on merchandise held for sale."
+  },
+  {
+    "slug": "stocks_investments",
+    "name_en": "Stocks, Shares & Investments",
+    "name_ar": "الأسهم والاستثمارات",
+    "description_en": "Contemporary rulings on equities, funds, and retirement accounts."
+  },
+  {
+    "slug": "debts",
+    "name_en": "Debts (Owed & Owed to You)",
+    "name_ar": "الديون",
+    "description_en": "Treatment of receivables and liabilities when calculating Zakat."
+  },
+  {
+    "slug": "crops_livestock",
+    "name_en": "Crops, Fruits & Livestock",
+    "name_ar": "الزروع والثمار وبهيمة الأنعام",
+    "description_en": "Zakat on agricultural produce and grazing livestock."
+  },
+  {
+    "slug": "recipients",
+    "name_en": "Recipients of Zakat (Asnaf)",
+    "name_ar": "مصارف الزكاة",
+    "description_en": "The eight categories eligible to receive Zakat and rules on distribution."
+  },
+  {
+    "slug": "zakat_al_fitr",
+    "name_en": "Zakat al-Fitr",
+    "name_ar": "زكاة الفطر",
+    "description_en": "Obligatory charity at the end of Ramadan."
+  }
+]

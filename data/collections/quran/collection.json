@@ -1,0 +1,13 @@
+{
+  "id": "quran",
+  "title_en": "The Noble Quran (Zakat Verses)",
+  "title_ar": "القرآن الكريم (آيات الزكاة)",
+  "author_en": "Revelation (Allah)",
+  "author_ar": "كلام الله تعالى",
+  "author_death_ah": null,
+  "source_tier": "quran",
+  "license": "Public Domain (Arabic); verify translation license per entry",
+  "edition_info": "To be verified against Tanzil.net Uthmani text",
+  "source_url": "https://tanzil.net",
+  "description_en": "Selected Quranic verses establishing the obligation, recipients, and principles of Zakat."
+}

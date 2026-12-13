@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zakat Principles Book File",
+  "type": "object",
+  "required": ["collection_id", "slug", "title_en", "chapters", "entries"],
+  "properties": {
+    "collection_id": { "type": "string" },
+    "book_number": { "type": ["integer", "null"] },
+    "slug": { "type": "string" },
+    "title_en": { "type": "string" },
+    "title_ar": { "type": ["string", "null"] },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chapter_number", "title_en"],
+        "properties": {
+          "chapter_number": { "type": "integer" },
+          "title_en": { "type": "string" },
+          "title_ar": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "entry_number",
+          "permalink",
+          "reference_en",
+          "status",
+          "verified"
+        ],
+        "properties": {
+          "chapter_number": { "type": ["integer", "null"] },
+          "entry_number": { "type": "string" },
+          "permalink": { "type": "string" },
+          "reference_en": { "type": "string" },
+          "reference_ar": { "type": ["string", "null"] },
+          "volume": { "type": ["string", "null"] },
+          "page": { "type": ["string", "null"] },
+          "arabic_text": { "type": ["string", "null"] },
+          "english_text": { "type": ["string", "null"] },
+          "translator": { "type": ["string", "null"] },
+          "status": {
+            "type": "string",
+            "enum": ["quran", "sahih", "hasan", "ijma", "majority", "ikhtilaf", "unclassified"]
+          },
+          "grading_source": { "type": ["string", "null"] },
+          "verified": { "type": "boolean" },
+          "topics": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "notes": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

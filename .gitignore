@@ -1,0 +1,6 @@
+dist/*.db
+dist/*.db-shm
+dist/*.db-wal
+__pycache__/
+*.pyc
+.DS_Store
