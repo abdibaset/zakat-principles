@@ -121,14 +121,27 @@ def build() -> None:
                 )
 
             section = entry.get("section")
+            is_verified = bool(entry.get("verified"))
+            verified_by = entry.get("verified_by") or {}
+            verifier_name = (verified_by.get("name") or "").strip() or None
+            verifier_email = (verified_by.get("email") or "").strip() or None
+            verified_at = (verified_by.get("verified_at") or "").strip() or None
+
+            if is_verified and (not verifier_name or not verifier_email):
+                raise SystemExit(
+                    f"Verified entry {entry_id} in {source_path} must include "
+                    f"verified_by.name and verified_by.email"
+                )
+
             conn.execute(
                 """
                 INSERT INTO entries (
                     id, permalink, source_id, section, entry_number,
                     reference_en, reference_ar, volume, page,
                     english_text, arabic_text, arabic_normalized, translator,
-                    status, grading_source, verified, notes
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    status, grading_source, verified,
+                    verified_by_name, verified_by_email, verified_at, notes
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     entry_id,
@@ -146,7 +159,10 @@ def build() -> None:
                     entry.get("translator"),
                     entry["status"],
                     entry.get("grading_source"),
-                    1 if entry.get("verified") else 0,
+                    1 if is_verified else 0,
+                    verifier_name,
+                    verifier_email,
+                    verified_at,
                     entry.get("notes"),
                 ),
             )

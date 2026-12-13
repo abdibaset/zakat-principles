@@ -91,6 +91,13 @@ def audit() -> int:
 
             if entry.get("verified") is True:
                 verified_count += 1
+                vby = entry.get("verified_by") or {}
+                v_name = (vby.get("name") or "").strip() if isinstance(vby, dict) else ""
+                v_email = (vby.get("email") or "").strip() if isinstance(vby, dict) else ""
+                if not v_name or not v_email or "@" not in v_email:
+                    errors.append(
+                        f"{rel} [{entry_id}]: marked verified without valid verified_by.name and verified_by.email"
+                    )
                 if not entry.get("grading_source") and not src.get("edition_info"):
                     warnings.append(
                         f"{rel} [{entry_id}]: marked verified without grading_source or edition_info"

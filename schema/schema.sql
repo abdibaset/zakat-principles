@@ -36,8 +36,12 @@ CREATE TABLE IF NOT EXISTS entries (
     ),
     grading_source TEXT,
     verified INTEGER NOT NULL DEFAULT 0 CHECK (verified IN (0, 1)),
+    verified_by_name TEXT,
+    verified_by_email TEXT,
+    verified_at TEXT,
     notes TEXT,
-    CHECK (english_text IS NOT NULL OR arabic_text IS NOT NULL)
+    CHECK (english_text IS NOT NULL OR arabic_text IS NOT NULL),
+    CHECK (verified = 0 OR (verified_by_name IS NOT NULL AND verified_by_email IS NOT NULL))
 );
 
 CREATE TABLE IF NOT EXISTS topics (

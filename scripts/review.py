@@ -5,13 +5,17 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import webbrowser
+from datetime import datetime, timezone
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from build_db import ROOT, SOURCES_DIR, TOPICS_PATH, build as rebuild_db
+
+EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 
 HTML_PAGE = r"""<!DOCTYPE html>
 <html lang="en">
@@ -150,13 +154,46 @@ HTML_PAGE = r"""<!DOCTYPE html>
       gap: 0.6rem;
     }
 
-    select, input[type="search"], input[type="text"] {
+    select, input[type="search"], input[type="text"], input[type="email"] {
       background: var(--bg);
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 6px;
       padding: 0.45rem 0.65rem;
       font-size: 0.9rem;
+    }
+
+    .reviewer-bar {
+      margin-top: 0.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.55rem 0.75rem;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.85rem;
+    }
+
+    .reviewer-bar strong {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .reviewer-bar input {
+      flex: 1 1 180px;
+    }
+
+    .reviewer-bar input.invalid {
+      border-color: #dc2626;
+      outline: 1px solid #dc2626;
+    }
+
+    .verified-meta {
+      font-size: 0.8rem;
+      color: var(--ok-fg);
+      margin-top: 0.25rem;
     }
 
     input[type="search"] {
@@ -330,6 +367,11 @@ HTML_PAGE = r"""<!DOCTYPE html>
           <progress id="progress-bar" max="100" value="0"></progress>
         </div>
       </div>
+      <div class="reviewer-bar">
+        <strong>Verifier (required to verify):</strong>
+        <input id="verifier-name" type="text" placeholder="Your full name *" autocomplete="name" aria-label="Verifier full name" required>
+        <input id="verifier-email" type="email" placeholder="Your contact email *" autocomplete="email" aria-label="Verifier contact email" required>
+      </div>
       <div class="controls">
         <select id="source-filter" aria-label="Filter by source"></select>
         <select id="status-filter" aria-label="Filter by verification status">
@@ -430,12 +472,18 @@ HTML_PAGE = r"""<!DOCTYPE html>
           ? `<a class="ext-link" href="${escapeHtml(entry.external_url)}" target="_blank" rel="noopener noreferrer">Check original &#8599;</a>`
           : '';
 
+        const vby = entry.verified_by;
+        const verifiedLine = entry.verified && vby && vby.name
+          ? `<div class="verified-meta">Verified by ${escapeHtml(vby.name)} (${escapeHtml(vby.email || '')})${vby.verified_at ? ' · ' + escapeHtml(vby.verified_at.slice(0, 10)) : ''}</div>`
+          : '';
+
         return `
           <article class="card" data-source="${escapeHtml(src.id)}" data-entry="${escapeHtml(entry.entry_number)}">
             <div class="card-head">
               <div>
                 <div class="ref-title">${escapeHtml(entry.reference_en)}</div>
                 <div class="meta">${escapeHtml(src.title_en)}${entry.section ? ' · ' + escapeHtml(entry.section) : ''} · <code>${escapeHtml(entry.permalink)}</code></div>
+                ${verifiedLine}
               </div>
               <div class="badges">
                 ${verifyLink}
@@ -477,6 +525,28 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
     async function saveCard(card, entry, verifiedValue) {
       const toast = card.querySelector('.toast');
+      const nameInput = document.getElementById('verifier-name');
+      const emailInput = document.getElementById('verifier-email');
+      const verifierName = nameInput.value.trim();
+      const verifierEmail = emailInput.value.trim();
+
+      nameInput.classList.remove('invalid');
+      emailInput.classList.remove('invalid');
+
+      if (verifiedValue) {
+        let missing = false;
+        if (!verifierName) { nameInput.classList.add('invalid'); missing = true; }
+        if (!verifierEmail || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(verifierEmail)) {
+          emailInput.classList.add('invalid');
+          missing = true;
+        }
+        if (missing) {
+          toast.textContent = 'Enter your name & valid email above to verify.';
+          (!verifierName ? nameInput : emailInput).focus();
+          return;
+        }
+      }
+
       const buttons = card.querySelectorAll('button');
       buttons.forEach(b => b.disabled = true);
       toast.textContent = 'Saving...';
@@ -492,6 +562,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
             source_id: card.dataset.source,
             entry_number: card.dataset.entry,
             verified: verifiedValue,
+            verifier_name: verifierName,
+            verifier_email: verifierEmail,
             topics,
             notes,
           }),
@@ -500,6 +572,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         if (!res.ok) throw new Error(data.error || 'Save failed');
 
         entry.verified = verifiedValue;
+        entry.verified_by = data.verified_by || null;
         entry.topics = topics;
         entry.notes = notes;
         toast.textContent = 'Saved!';
@@ -509,6 +582,14 @@ HTML_PAGE = r"""<!DOCTYPE html>
         buttons.forEach(b => b.disabled = false);
       }
     }
+
+    // Persist verifier identity locally across page refreshes
+    const nameEl = document.getElementById('verifier-name');
+    const emailEl = document.getElementById('verifier-email');
+    nameEl.value = localStorage.getItem('zp_verifier_name') || '';
+    emailEl.value = localStorage.getItem('zp_verifier_email') || '';
+    nameEl.addEventListener('input', () => localStorage.setItem('zp_verifier_name', nameEl.value));
+    emailEl.addEventListener('input', () => localStorage.setItem('zp_verifier_email', emailEl.value));
 
     ['source-filter', 'status-filter', 'topic-filter'].forEach(id => {
       document.getElementById(id).addEventListener('change', render);
@@ -564,12 +645,28 @@ def load_all_data() -> dict:
     return {"topics": topics, "sources": sources}
 
 
-def update_entry(source_id: str, entry_number: str, verified: bool, topics: list[str], notes: str | None) -> None:
+def update_entry(
+    source_id: str,
+    entry_number: str,
+    verified: bool,
+    topics: list[str],
+    notes: str | None,
+    verifier_name: str | None = None,
+    verifier_email: str | None = None,
+) -> dict | None:
     topics_doc = json.loads(TOPICS_PATH.read_text(encoding="utf-8"))
     valid_topics = {t["slug"] for t in (topics_doc["topics"] if isinstance(topics_doc, dict) else topics_doc)}
     unknown = [t for t in topics if t not in valid_topics]
     if unknown:
         raise ValueError(f"Unknown topic slug(s): {', '.join(unknown)}")
+
+    clean_name = (verifier_name or "").strip()
+    clean_email = (verifier_email or "").strip()
+    if verified:
+        if not clean_name:
+            raise ValueError("Verifier name is required to mark an entry verified.")
+        if not clean_email or not EMAIL_RE.match(clean_email):
+            raise ValueError("A valid verifier email is required to mark an entry verified.")
 
     for path in sorted(SOURCES_DIR.rglob("*.json")):
         src = json.loads(path.read_text(encoding="utf-8"))
@@ -578,11 +675,22 @@ def update_entry(source_id: str, entry_number: str, verified: bool, topics: list
         for entry in src.get("entries", []):
             if str(entry.get("entry_number")) == str(entry_number):
                 entry["verified"] = bool(verified)
+                if verified:
+                    existing = entry.get("verified_by") or {}
+                    entry["verified_by"] = {
+                        "name": clean_name,
+                        "email": clean_email,
+                        "verified_at": existing.get("verified_at")
+                        if existing.get("name") == clean_name and existing.get("email") == clean_email
+                        else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    }
+                else:
+                    entry["verified_by"] = None
                 entry["topics"] = topics
                 entry["notes"] = notes
                 path.write_text(json.dumps(src, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 rebuild_db()
-                return
+                return entry["verified_by"]
         raise KeyError(f"Entry '{entry_number}' not found in '{source_id}'")
     raise KeyError(f"Source '{source_id}' not found")
 
@@ -618,14 +726,16 @@ class ReviewHandler(BaseHTTPRequestHandler):
             length = int(self.headers.get("Content-Length", "0"))
             raw = self.rfile.read(length)
             body = json.loads(raw.decode("utf-8"))
-            update_entry(
+            verified_by = update_entry(
                 source_id=body["source_id"],
                 entry_number=str(body["entry_number"]),
                 verified=bool(body["verified"]),
                 topics=list(body.get("topics") or []),
                 notes=body.get("notes"),
+                verifier_name=body.get("verifier_name"),
+                verifier_email=body.get("verifier_email"),
             )
-            self._send_json({"ok": True})
+            self._send_json({"ok": True, "verified_by": verified_by})
         except (KeyError, ValueError, json.JSONDecodeError) as exc:
             self._send_json({"error": str(exc)}, HTTPStatus.BAD_REQUEST)
 

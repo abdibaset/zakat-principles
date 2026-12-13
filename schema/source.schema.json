@@ -40,6 +40,15 @@
           },
           "grading_source": { "type": ["string", "null"] },
           "verified": { "type": "boolean" },
+          "verified_by": {
+            "type": ["object", "null"],
+            "required": ["name", "email"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "email": { "type": "string", "format": "email" },
+              "verified_at": { "type": ["string", "null"] }
+            }
+          },
           "topics": {
             "type": "array",
             "items": { "type": "string" }
