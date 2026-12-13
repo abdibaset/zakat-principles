@@ -9,7 +9,7 @@
   "license": "Public Domain (Arabic Uthmani text); Saheeh International English translation via AlQuran Cloud API",
   "edition_info": "Tanzil / Uthmani script (quran-uthmani) & Saheeh International (en.sahih)",
   "source_url": "https://alquran.cloud/api",
-  "description_en": "All 30 explicit Zakat verses in the Quran plus 9 foundational Zakat-ruling verses (gold/silver, harvest, trade earnings, collection, and the eight recipients).",
+  "description_en": "All 30 explicit Zakat verses in the Quran, 9 foundational Zakat-ruling verses, and 12 explicit Sadaqah/charity verses (51 total).",
   "entries": [
     {
       "section": "Surah Al-Baqara",
@@ -90,6 +90,44 @@
     },
     {
       "section": "Surah Al-Baqara",
+      "entry_number": "2:263",
+      "permalink": "/quran/2/263",
+      "reference_en": "Quran 2:263 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 263",
+      "volume": null,
+      "page": null,
+      "english_text": "Kind speech and forgiveness are better than charity followed by injury. And Allah is Free of need and Forbearing.",
+      "arabic_text": "۞ قَوْلٌۭ مَّعْرُوفٌۭ وَمَغْفِرَةٌ خَيْرٌۭ مِّن صَدَقَةٍۢ يَتْبَعُهَآ أَذًۭى ۗ وَٱللَّهُ غَنِىٌّ حَلِيمٌۭ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "ikhraj-al-zakah"
+      ],
+      "notes": "Sadaqah / charity etiquette (kind speech over harmful charity)."
+    },
+    {
+      "section": "Surah Al-Baqara",
+      "entry_number": "2:264",
+      "permalink": "/quran/2/264",
+      "reference_en": "Quran 2:264 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 264",
+      "volume": null,
+      "page": null,
+      "english_text": "O you who have believed, do not invalidate your charities with reminders or injury as does one who spends his wealth [only] to be seen by the people and does not believe in Allah and the Last Day. His example is like that of a [large] smooth stone upon which is dust and is hit by a downpour that leaves it bare. They are unable [to keep] anything of what they have earned. And Allah does not guide the disbelieving people.",
+      "arabic_text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تُبْطِلُوا۟ صَدَقَٰتِكُم بِٱلْمَنِّ وَٱلْأَذَىٰ كَٱلَّذِى يُنفِقُ مَالَهُۥ رِئَآءَ ٱلنَّاسِ وَلَا يُؤْمِنُ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ ۖ فَمَثَلُهُۥ كَمَثَلِ صَفْوَانٍ عَلَيْهِ تُرَابٌۭ فَأَصَابَهُۥ وَابِلٌۭ فَتَرَكَهُۥ صَلْدًۭا ۖ لَّا يَقْدِرُونَ عَلَىٰ شَىْءٍۢ مِّمَّا كَسَبُوا۟ ۗ وَٱللَّهُ لَا يَهْدِى ٱلْقَوْمَ ٱلْكَٰفِرِينَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "ikhraj-al-zakah"
+      ],
+      "notes": "Warning against invalidating charity (sadaqat) with reminders or harm."
+    },
+    {
+      "section": "Surah Al-Baqara",
       "entry_number": "2:267",
       "permalink": "/quran/2/267",
       "reference_en": "Quran 2:267 (Al-Baqara)",
@@ -107,6 +145,44 @@
         "zakat-al-hubub-wal-thimar"
       ],
       "notes": "Cited in classical fiqh for Zakah on trade earnings and produce of the earth."
+    },
+    {
+      "section": "Surah Al-Baqara",
+      "entry_number": "2:271",
+      "permalink": "/quran/2/271",
+      "reference_en": "Quran 2:271 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 271",
+      "volume": null,
+      "page": null,
+      "english_text": "If you disclose your charitable expenditures, they are good; but if you conceal them and give them to the poor, it is better for you, and He will remove from you some of your misdeeds [thereby]. And Allah, with what you do, is [fully] Acquainted.",
+      "arabic_text": "إِن تُبْدُوا۟ ٱلصَّدَقَٰتِ فَنِعِمَّا هِىَ ۖ وَإِن تُخْفُوهَا وَتُؤْتُوهَا ٱلْفُقَرَآءَ فَهُوَ خَيْرٌۭ لَّكُمْ ۚ وَيُكَفِّرُ عَنكُم مِّن سَيِّـَٔاتِكُمْ ۗ وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌۭ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "ikhraj-al-zakah"
+      ],
+      "notes": "Disclosing vs. concealing charity (sadaqat); cited in Bab Ikhraj al-Zakah."
+    },
+    {
+      "section": "Surah Al-Baqara",
+      "entry_number": "2:276",
+      "permalink": "/quran/2/276",
+      "reference_en": "Quran 2:276 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 276",
+      "volume": null,
+      "page": null,
+      "english_text": "Allah destroys interest and gives increase for charities. And Allah does not like every sinning disbeliever.",
+      "arabic_text": "يَمْحَقُ ٱللَّهُ ٱلرِّبَوٰا۟ وَيُرْبِى ٱلصَّدَقَٰتِ ۗ وَٱللَّهُ لَا يُحِبُّ كُلَّ كَفَّارٍ أَثِيمٍ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": "Allah destroys riba and increases charities (sadaqat)."
     },
     {
       "section": "Surah Al-Baqara",
@@ -128,6 +204,25 @@
       "notes": null
     },
     {
+      "section": "Surah Al-Baqara",
+      "entry_number": "2:280",
+      "permalink": "/quran/2/280",
+      "reference_en": "Quran 2:280 (Al-Baqara)",
+      "reference_ar": "سُورَةُ البَقَرَةِ: 280",
+      "volume": null,
+      "page": null,
+      "english_text": "And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.",
+      "arabic_text": "وَإِن كَانَ ذُو عُسْرَةٍۢ فَنَظِرَةٌ إِلَىٰ مَيْسَرَةٍۢ ۚ وَأَن تَصَدَّقُوا۟ خَيْرٌۭ لَّكُمْ ۖ إِن كُنتُمْ تَعْلَمُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": "Remitting debt to one in hardship as charity (sadaqah)."
+    },
+    {
       "section": "Surah An-Nisaa",
       "entry_number": "4:77",
       "permalink": "/quran/4/77",
@@ -145,6 +240,25 @@
         "kitab-al-zakah"
       ],
       "notes": null
+    },
+    {
+      "section": "Surah An-Nisaa",
+      "entry_number": "4:114",
+      "permalink": "/quran/4/114",
+      "reference_en": "Quran 4:114 (An-Nisaa)",
+      "reference_ar": "سُورَةُ النِّسَاءِ: 114",
+      "volume": null,
+      "page": null,
+      "english_text": "No good is there in much of their private conversation, except for those who enjoin charity or that which is right or conciliation between people. And whoever does that seeking means to the approval of Allah - then We are going to give him a great reward.",
+      "arabic_text": "۞ لَّا خَيْرَ فِى كَثِيرٍۢ مِّن نَّجْوَىٰهُمْ إِلَّا مَنْ أَمَرَ بِصَدَقَةٍ أَوْ مَعْرُوفٍ أَوْ إِصْلَٰحٍۭ بَيْنَ ٱلنَّاسِ ۚ وَمَن يَفْعَلْ ذَٰلِكَ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ فَسَوْفَ نُؤْتِيهِ أَجْرًا عَظِيمًۭا",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": "Enjoining charity (sadaqah)."
     },
     {
       "section": "Surah An-Nisaa",
@@ -340,6 +454,25 @@
     },
     {
       "section": "Surah At-Tawba",
+      "entry_number": "9:58",
+      "permalink": "/quran/9/58",
+      "reference_en": "Quran 9:58 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 58",
+      "volume": null,
+      "page": null,
+      "english_text": "And among them are some who criticize you concerning the [distribution of] charities. If they are given from them, they approve; but if they are not given from them, at once they become angry.",
+      "arabic_text": "وَمِنْهُم مَّن يَلْمِزُكَ فِى ٱلصَّدَقَٰتِ فَإِنْ أُعْطُوا۟ مِنْهَا رَضُوا۟ وَإِن لَّمْ يُعْطَوْا۟ مِنْهَآ إِذَا هُمْ يَسْخَطُونَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "ahl-al-zakah"
+      ],
+      "notes": "Context preceding 9:60 regarding distribution of charities (sadaqat)."
+    },
+    {
+      "section": "Surah At-Tawba",
       "entry_number": "9:60",
       "permalink": "/quran/9/60",
       "reference_en": "Quran 9:60 (At-Tawba)",
@@ -378,6 +511,25 @@
     },
     {
       "section": "Surah At-Tawba",
+      "entry_number": "9:79",
+      "permalink": "/quran/9/79",
+      "reference_en": "Quran 9:79 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 79",
+      "volume": null,
+      "page": null,
+      "english_text": "Those who criticize the contributors among the believers concerning [their] charities and [criticize] the ones who find nothing [to spend] except their effort, so they ridicule them - Allah will ridicule them, and they will have a painful punishment.",
+      "arabic_text": "ٱلَّذِينَ يَلْمِزُونَ ٱلْمُطَّوِّعِينَ مِنَ ٱلْمُؤْمِنِينَ فِى ٱلصَّدَقَٰتِ وَٱلَّذِينَ لَا يَجِدُونَ إِلَّا جُهْدَهُمْ فَيَسْخَرُونَ مِنْهُمْ ۙ سَخِرَ ٱللَّهُ مِنْهُمْ وَلَهُمْ عَذَابٌ أَلِيمٌ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "ikhraj-al-zakah"
+      ],
+      "notes": "Regarding those who criticize believers who give in charity (sadaqat)."
+    },
+    {
+      "section": "Surah At-Tawba",
       "entry_number": "9:103",
       "permalink": "/quran/9/103",
       "reference_en": "Quran 9:103 (At-Tawba)",
@@ -395,6 +547,26 @@
         "ikhraj-al-zakah"
       ],
       "notes": "Command to collect Zakah from wealth as purification."
+    },
+    {
+      "section": "Surah At-Tawba",
+      "entry_number": "9:104",
+      "permalink": "/quran/9/104",
+      "reference_en": "Quran 9:104 (At-Tawba)",
+      "reference_ar": "سُورَةُ التَّوۡبَةِ: 104",
+      "volume": null,
+      "page": null,
+      "english_text": "Do they not know that it is Allah who accepts repentance from His servants and receives charities and that it is Allah who is the Accepting of repentance, the Merciful?",
+      "arabic_text": "أَلَمْ يَعْلَمُوٓا۟ أَنَّ ٱللَّهَ هُوَ يَقْبَلُ ٱلتَّوْبَةَ عَنْ عِبَادِهِۦ وَيَأْخُذُ ٱلصَّدَقَٰتِ وَأَنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah",
+        "ikhraj-al-zakah"
+      ],
+      "notes": "Continuation of 9:103: Allah accepts repentance and receives charities (sadaqat)."
     },
     {
       "section": "Surah Maryam",
@@ -664,6 +836,44 @@
       "notes": null
     },
     {
+      "section": "Surah Al-Hadid",
+      "entry_number": "57:18",
+      "permalink": "/quran/57/18",
+      "reference_en": "Quran 57:18 (Al-Hadid)",
+      "reference_ar": "سُورَةُ الحَدِيدِ: 18",
+      "volume": null,
+      "page": null,
+      "english_text": "Indeed, the men who practice charity and the women who practice charity and [they who] have loaned Allah a goodly loan - it will be multiplied for them, and they will have a noble reward.",
+      "arabic_text": "إِنَّ ٱلْمُصَّدِّقِينَ وَٱلْمُصَّدِّقَٰتِ وَأَقْرَضُوا۟ ٱللَّهَ قَرْضًا حَسَنًۭا يُضَٰعَفُ لَهُمْ وَلَهُمْ أَجْرٌۭ كَرِيمٌۭ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": "Reward for charitable men and women (al-mussaddiqin wal-mussaddiqat)."
+    },
+    {
+      "section": "Surah Al-Mujaadila",
+      "entry_number": "58:12",
+      "permalink": "/quran/58/12",
+      "reference_en": "Quran 58:12 (Al-Mujaadila)",
+      "reference_ar": "سُورَةُ المُجَادلَةِ: 12",
+      "volume": null,
+      "page": null,
+      "english_text": "O you who have believed, when you [wish to] privately consult the Messenger, present before your consultation a charity. That is better for you and purer. But if you find not [the means] - then indeed, Allah is Forgiving and Merciful.",
+      "arabic_text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ إِذَا نَٰجَيْتُمُ ٱلرَّسُولَ فَقَدِّمُوا۟ بَيْنَ يَدَىْ نَجْوَىٰكُمْ صَدَقَةًۭ ۚ ذَٰلِكَ خَيْرٌۭ لَّكُمْ وَأَطْهَرُ ۚ فَإِن لَّمْ تَجِدُوا۟ فَإِنَّ ٱللَّهَ غَفُورٌۭ رَّحِيمٌ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "kitab-al-zakah"
+      ],
+      "notes": "Offering charity (sadaqah) before private consultation; context for 58:13."
+    },
+    {
       "section": "Surah Al-Mujaadila",
       "entry_number": "58:13",
       "permalink": "/quran/58/13",
@@ -681,6 +891,25 @@
         "kitab-al-zakah"
       ],
       "notes": null
+    },
+    {
+      "section": "Surah Al-Munaafiqoon",
+      "entry_number": "63:10",
+      "permalink": "/quran/63/10",
+      "reference_en": "Quran 63:10 (Al-Munaafiqoon)",
+      "reference_ar": "سُورَةُ المُنَافِقُونَ: 10",
+      "volume": null,
+      "page": null,
+      "english_text": "And spend [in the way of Allah] from what We have provided you before death approaches one of you and he says, \"My Lord, if only You would delay me for a brief term so I would give charity and be among the righteous.\"",
+      "arabic_text": "وَأَنفِقُوا۟ مِن مَّا رَزَقْنَٰكُم مِّن قَبْلِ أَن يَأْتِىَ أَحَدَكُمُ ٱلْمَوْتُ فَيَقُولَ رَبِّ لَوْلَآ أَخَّرْتَنِىٓ إِلَىٰٓ أَجَلٍۢ قَرِيبٍۢ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ",
+      "translator": "Saheeh International (via AlQuran Cloud API)",
+      "status": "quran",
+      "grading_source": "Quran (Mutawatir)",
+      "verified": false,
+      "topics": [
+        "ikhraj-al-zakah"
+      ],
+      "notes": "Spending and giving charity before death approaches."
     },
     {
       "section": "Surah Al-Ma'aarij",
