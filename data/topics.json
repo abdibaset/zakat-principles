@@ -1,74 +1,59 @@
-[
-  {
-    "slug": "obligation",
-    "name_en": "Obligation & Virtue of Zakat",
-    "name_ar": "وجوب الزكاة وفضلها",
-    "description_en": "Foundational proofs establishing Zakat as a pillar of Islam and warnings against withholding it."
+{
+  "taxonomy_source": {
+    "book_en": "Zad al-Mustaqni' fi Ikhtisar al-Muqni' (Kitab al-Zakah)",
+    "book_ar": "زاد المستقنع في اختصار المقنع (كتاب الزكاة)",
+    "author_en": "Imam Sharaf al-Din Musa al-Hajjawi",
+    "author_death_ah": 968,
+    "notes": "Mirrors the exact chapter (bab) structure of Kitab al-Zakah in Zad al-Mustaqni'. Additional sub-topics may be added later only when grounded in documented scholarly works."
   },
-  {
-    "slug": "conditions",
-    "name_en": "Conditions of Obligation",
-    "name_ar": "شروط وجوب الزكاة",
-    "description_en": "Islam, freedom, full ownership, reaching nisab, and passage of a lunar year (hawl)."
-  },
-  {
-    "slug": "nisab",
-    "name_en": "Nisab (Minimum Threshold)",
-    "name_ar": "النصاب",
-    "description_en": "Minimum zakatable wealth thresholds for gold, silver, cash, livestock, and crops."
-  },
-  {
-    "slug": "hawl",
-    "name_en": "Hawl (One Lunar Year)",
-    "name_ar": "الحول",
-    "description_en": "Completion of one lunar year on zakatable wealth and its exceptions (e.g. crops, rikaz)."
-  },
-  {
-    "slug": "gold_silver",
-    "name_en": "Gold, Silver & Jewelry",
-    "name_ar": "الذهب والفضة والحلي",
-    "description_en": "Rulings on gold, silver bullion, coins, and personal jewelry."
-  },
-  {
-    "slug": "cash_currency",
-    "name_en": "Cash & Paper Currency",
-    "name_ar": "النقود والأوراق المالية",
-    "description_en": "Rulings on fiat money, savings accounts, and bank balances."
-  },
-  {
-    "slug": "trade_goods",
-    "name_en": "Trade Goods & Business Inventory",
-    "name_ar": "عروض التجارة",
-    "description_en": "Valuation and Zakat on merchandise held for sale."
-  },
-  {
-    "slug": "stocks_investments",
-    "name_en": "Stocks, Shares & Investments",
-    "name_ar": "الأسهم والاستثمارات",
-    "description_en": "Contemporary rulings on equities, funds, and retirement accounts."
-  },
-  {
-    "slug": "debts",
-    "name_en": "Debts (Owed & Owed to You)",
-    "name_ar": "الديون",
-    "description_en": "Treatment of receivables and liabilities when calculating Zakat."
-  },
-  {
-    "slug": "crops_livestock",
-    "name_en": "Crops, Fruits & Livestock",
-    "name_ar": "الزروع والثمار وبهيمة الأنعام",
-    "description_en": "Zakat on agricultural produce and grazing livestock."
-  },
-  {
-    "slug": "recipients",
-    "name_en": "Recipients of Zakat (Asnaf)",
-    "name_ar": "مصارف الزكاة",
-    "description_en": "The eight categories eligible to receive Zakat and rules on distribution."
-  },
-  {
-    "slug": "zakat_al_fitr",
-    "name_en": "Zakat al-Fitr",
-    "name_ar": "زكاة الفطر",
-    "description_en": "Obligatory charity at the end of Ramadan."
-  }
-]
+  "topics": [
+    {
+      "slug": "kitab-al-zakah",
+      "name_en": "Book of Zakah (Introduction & Conditions)",
+      "name_ar": "كتاب الزكاة",
+      "description_en": "Introductory section covering the obligation and conditions of Zakah, nisab, hawl, and debts."
+    },
+    {
+      "slug": "zakat-al-anam",
+      "name_en": "Zakah of Livestock",
+      "name_ar": "باب زكاة بهيمة الأنعام",
+      "description_en": "Rulings and thresholds for grazing livestock (camels, cattle, sheep, and goats)."
+    },
+    {
+      "slug": "zakat-al-hubub-wal-thimar",
+      "name_en": "Zakah of Grains and Fruits",
+      "name_ar": "باب زكاة الحبوب والثمار",
+      "description_en": "Rulings, thresholds, and rates for agricultural produce (grains and fruits)."
+    },
+    {
+      "slug": "zakat-al-naqdayn",
+      "name_en": "Zakah of the Two Currencies (Gold & Silver)",
+      "name_ar": "باب زكاة النقدين",
+      "description_en": "Rulings and thresholds for gold, silver, and jewelry."
+    },
+    {
+      "slug": "zakat-al-urud",
+      "name_en": "Zakah of Trade Goods",
+      "name_ar": "باب زكاة العروض",
+      "description_en": "Valuation and Zakah on commercial merchandise held for trade."
+    },
+    {
+      "slug": "zakat-al-fitr",
+      "name_en": "Zakah al-Fitr",
+      "name_ar": "باب زكاة الفطر",
+      "description_en": "Obligatory charity due at the end of Ramadan."
+    },
+    {
+      "slug": "ikhraj-al-zakah",
+      "name_en": "Payment of Zakah",
+      "name_ar": "باب إخراج الزكاة",
+      "description_en": "Timing, prompt payment, advancing or delaying payment, and distribution mechanics."
+    },
+    {
+      "slug": "ahl-al-zakah",
+      "name_en": "Recipients of Zakah",
+      "name_ar": "باب أهل الزكاة",
+      "description_en": "The eight eligible categories of recipients and those who may not receive Zakah."
+    }
+  ]
+}

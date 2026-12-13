@@ -38,13 +38,13 @@ python3 scripts/build_db.py
 # Search entries
 python3 scripts/search.py "zakah"
 python3 scripts/search.py "الزكاة"
-python3 scripts/search.py --topic obligation
+python3 scripts/search.py --topic kitab-al-zakah
 ```
 
 ## Project Layout
 
 - `schema/` — SQLite FTS5 schema (`schema.sql`) and JSON schema (`source.schema.json`)
-- `data/topics.json` — Zakat topic tags (`nisab`, `hawl`, `gold_silver`, `debts`, etc.)
+- `data/topics.json` — Chapter taxonomy grounded in *Zad al-Mustaqni'* (*Kitab al-Zakah*)
 - `data/sources/` — Verbatim source files organized by Quran, Hadith, and scholar/book
 - `scripts/build_db.py` — Validates JSON and compiles `dist/zakat.db`
 - `scripts/search.py` — CLI for searching and inspecting citations

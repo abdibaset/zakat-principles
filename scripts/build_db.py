@@ -60,7 +60,8 @@ def build() -> None:
     conn.executescript(SCHEMA_PATH.read_text(encoding="utf-8"))
 
     # 1. Load topics
-    topics = load_json(TOPICS_PATH)
+    topics_doc = load_json(TOPICS_PATH)
+    topics = topics_doc["topics"] if isinstance(topics_doc, dict) else topics_doc
     valid_topic_slugs: set[str] = set()
     for topic in topics:
         conn.execute(
