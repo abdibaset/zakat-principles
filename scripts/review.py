@@ -359,13 +359,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
       </div>
       <div class="controls">
         <select id="source-filter" aria-label="Filter by source"></select>
-        <select id="status-filter" aria-label="Filter by verification status">
-          <option value="all">All entries</option>
-          <option value="unverified" selected>Unverified only</option>
-          <option value="verified">Verified only</option>
-        </select>
         <select id="topic-filter" aria-label="Filter by topic"></select>
-        <input id="search-input" type="search" placeholder="Filter by reference, English, or Arabic..." aria-label="Search entries">
+        <input id="search-input" type="search" placeholder="Filter unverified entries by reference, English, or Arabic..." aria-label="Search unverified entries">
       </div>
     </div>
   </header>
@@ -385,8 +380,11 @@ HTML_PAGE = r"""<!DOCTYPE html>
     function populateFilters() {
       const srcSel = document.getElementById('source-filter');
       const curSrc = srcSel.value || 'all';
-      srcSel.innerHTML = '<option value="all">All sources</option>' +
-        state.sources.map(s => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.title_en)} (${s.entries.length})</option>`).join('');
+      srcSel.innerHTML = '<option value="all">All sources (unverified)</option>' +
+        state.sources.map(s => {
+          const remaining = s.entries.filter(e => !e.verified).length;
+          return `<option value="${escapeHtml(s.id)}">${escapeHtml(s.title_en)} (${remaining} left)</option>`;
+        }).join('');
       srcSel.value = curSrc;
 
       const topSel = document.getElementById('topic-filter');
@@ -419,8 +417,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
     function render() {
       updateProgress();
+      populateFilters();
       const sourceFilter = document.getElementById('source-filter').value;
-      const statusFilter = document.getElementById('status-filter').value;
       const topicFilter = document.getElementById('topic-filter').value;
       const q = document.getElementById('search-input').value.trim().toLowerCase();
 
@@ -428,8 +426,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
       for (const src of state.sources) {
         if (sourceFilter !== 'all' && src.id !== sourceFilter) continue;
         for (const entry of src.entries) {
-          if (statusFilter === 'verified' && !entry.verified) continue;
-          if (statusFilter === 'unverified' && entry.verified) continue;
+          if (entry.verified) continue;
           if (topicFilter !== 'all' && !(entry.topics || []).includes(topicFilter)) continue;
           if (q) {
             const hay = `${entry.reference_en} ${entry.section || ''} ${entry.english_text || ''} ${entry.arabic_text || ''} ${entry.notes || ''}`.toLowerCase();
@@ -441,7 +438,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
       const container = document.getElementById('cards');
       if (!rows.length) {
-        container.innerHTML = '<div class="empty">No entries match the current filters.</div>';
+        container.innerHTML = '<div class="empty">No unverified entries match the current filters.</div>';
         return;
       }
 
@@ -494,8 +491,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
               </div>
               <div class="actions-row">
                 <input type="text" class="notes-input" placeholder="Reviewer notes (optional)" value="${escapeHtml(entry.notes || '')}" aria-label="Reviewer notes">
-                <button type="button" class="save-btn">Save</button>
-                <button type="button" class="primary toggle-btn">${entry.verified ? 'Mark Unverified' : 'Mark Verified'}</button>
+                <button type="button" class="save-btn">Save Draft</button>
+                <button type="button" class="primary toggle-btn">Mark Verified</button>
                 <span class="toast" aria-live="polite"></span>
               </div>
             </div>
@@ -509,8 +506,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
         const src = state.sources.find(s => s.id === sourceId);
         const entry = src.entries.find(e => String(e.entry_number) === entryNum);
 
-        card.querySelector('.save-btn').addEventListener('click', () => saveCard(card, entry, entry.verified));
-        card.querySelector('.toggle-btn').addEventListener('click', () => saveCard(card, entry, !entry.verified));
+        card.querySelector('.save-btn').addEventListener('click', () => saveCard(card, entry, false));
+        card.querySelector('.toggle-btn').addEventListener('click', () => saveCard(card, entry, true));
       });
     }
 
@@ -576,7 +573,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
       }
     }
 
-    ['source-filter', 'status-filter', 'topic-filter'].forEach(id => {
+    ['source-filter', 'topic-filter'].forEach(id => {
       document.getElementById(id).addEventListener('change', render);
     });
     document.getElementById('search-input').addEventListener('input', render);
