@@ -4,8 +4,8 @@ An open-source database of verbatim primary Islamic texts on Zakat—the Quran, 
 
 ## Principles
 
-- **Verbatim & Citable:** Entries include exact source references (book, chapter, volume, page, or narration number) and permanent URL slugs (e.g. `/quran/2/43`, `/bukhari/24/1`, `/ijma-ibn-al-mundhir/zakat/1`). Arabic text is included where necessary alongside English.
-- **Open Verification:** Texts are stored as structured JSON under `data/`, making corrections and reviews easy to track via Pull Requests.
+- **Verbatim & Citable:** Entries include exact source references (surah/verse, hadith number, or volume/page) and permanent URL paths (e.g. `/quran/2/43`, `/bukhari/24/1`, `/ibn-al-mundhir/al-ijma/1`). Arabic text is included where necessary alongside English.
+- **Open Verification:** Each source lives as a structured JSON file under `data/sources/`, making corrections and reviews easy to track via Pull Requests.
 - **Fast Search:** Compiles into a single portable SQLite database (`dist/zakat.db`) with full-text search across English and Arabic.
 - **Clean Licensing:** Only public-domain or openly licensed texts are stored verbatim. Copyrighted works are referenced by citation only unless redistribution is permitted.
 
@@ -13,13 +13,18 @@ An open-source database of verbatim primary Islamic texts on Zakat—the Quran, 
 
 Parts of the code, tooling, and data structuring in this repository are created with the assistance of AI. Because religious texts require precision, entries are marked with a `verified` flag (`true`/`false`) and should be cross-checked against original print editions and qualified scholars. Corrections via Pull Requests or Issues are always welcome.
 
-## Data Hierarchy
+## Data Layout
 
 ```text
-Collection (e.g. Sahih al-Bukhari, Al-Ijma' by Ibn al-Mundhir)
- └── Book (e.g. Book of Zakat)
-      └── Chapter (e.g. Obligation of Zakat)
-           └── Entry (verbatim text, reference, status, topics)
+data/
+├── topics.json
+└── sources/
+    ├── quran.json
+    ├── hadith/
+    │   └── <collection>.json          (e.g. sahih-bukhari.json)
+    └── scholars/
+        └── <scholar>/
+            └── <book>.json            (e.g. ibn-al-mundhir/al-ijma.json)
 ```
 
 ## Quick Start
@@ -38,8 +43,8 @@ python3 scripts/search.py --topic obligation
 
 ## Project Layout
 
-- `schema/` — SQLite FTS5 schema (`schema.sql`) and JSON schema (`entry.schema.json`)
+- `schema/` — SQLite FTS5 schema (`schema.sql`) and JSON schema (`source.schema.json`)
 - `data/topics.json` — Zakat topic tags (`nisab`, `hawl`, `gold_silver`, `debts`, etc.)
-- `data/collections/` — Source texts organized by collection and book
+- `data/sources/` — Verbatim source files organized by Quran, Hadith, and scholar/book
 - `scripts/build_db.py` — Validates JSON and compiles `dist/zakat.db`
 - `scripts/search.py` — CLI for searching and inspecting citations

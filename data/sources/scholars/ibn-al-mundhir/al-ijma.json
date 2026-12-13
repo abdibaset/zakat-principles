@@ -1,0 +1,14 @@
+{
+  "id": "ibn-al-mundhir/al-ijma",
+  "title_en": "Al-Ijma' (The Book of Consensus)",
+  "title_ar": "الإجماع",
+  "author_en": "Ibn al-Mundhir",
+  "author_ar": null,
+  "author_death_ah": 318,
+  "tier": "ijma",
+  "license": "Public Domain (Classical Arabic text)",
+  "edition_info": "To be verified against OpenITI / Dar al-Athar critical print edition",
+  "source_url": "https://github.com/OpenITI",
+  "description_en": "Foundational work documenting points of scholarly consensus (ijma') across the early generations of Islam.",
+  "entries": []
+}
